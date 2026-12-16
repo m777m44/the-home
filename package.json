@@ -2,17 +2,14 @@
   "name": "sky-market",
   "version": "1.0.0",
   "private": true,
-  "description": "SKY MARKET · سوق السماء — multi-vendor social marketplace (Arabic-first, mobile-first)",
+  "description": "SKY MARKET · سوق السماء — سوقك الاجتماعي الأول في العراق",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "db:push": "prisma db push",
-    "db:generate": "prisma generate",
-    "db:migrate": "prisma migrate dev",
-    "db:seed": "tsx prisma/seed.ts",
-    "db:reset": "prisma migrate reset"
+    "db:seed": "tsx prisma/seed.ts"
   },
   "prisma": {
     "seed": "tsx prisma/seed.ts"
@@ -30,9 +27,10 @@
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "postcss": "^8",
     "prisma": "^6.11.1",
     "tailwindcss": "^4",
-    "tsx": "^4.19.2",
+    "tsx": "^4",
     "typescript": "^5"
   }
 }

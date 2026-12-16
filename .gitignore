@@ -1,12 +1,21 @@
-node_modules
-.next
-out
-build
+# deps / build
+node_modules/
+.next/
+out/
+
+# database
+db/
+*.db
+*.db-journal
+
+# logs
 dev.log
 *.log
-.DS_Store
-.env*.local
-db/*.db
-db/*.db-journal
-tsconfig.tsbuildinfo
+
+# misc
+package-lock.json
+bun.lockb
+AGENTS.md
 next-env.d.ts
+tsconfig.tsbuildinfo
+.DS_Store
